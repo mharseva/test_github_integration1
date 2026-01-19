@@ -1,0 +1,28 @@
+# Uploads directory (keep folder structure but ignore user uploads)
+public/uploads/*
+!public/uploads/.gitkeep
+!public/uploads/sample_*.jpg
+!public/uploads/audio/
+public/uploads/audio/*
+!public/uploads/audio/.gitkeep
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker volumes
+db_data/
+
+# Logs
+*.log
